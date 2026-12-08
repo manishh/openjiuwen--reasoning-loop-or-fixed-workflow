@@ -1,0 +1,15 @@
+name: verify
+on: [push, workflow_dispatch]
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Smoke tests (offline model, no API key needed)
+        run: pytest -v
+      - name: Run the demo
+        run: python src/main.py
