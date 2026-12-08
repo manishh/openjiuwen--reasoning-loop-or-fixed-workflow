@@ -86,8 +86,8 @@ The ReAct run took three tool calls for one ticket and one for the other. The wo
 - Python 3.11, 3.12, or 3.13 (3.14 not supported)
 
 ```bash
-git clone https://github.com/draftdev/huawei-openjiuwen--reasoning-loop-or-fixed-workflow-how-agent-core-lets-yo
-cd huawei-openjiuwen--reasoning-loop-or-fixed-workflow-how-agent-core-lets-yo
+git clone https://github.com/manishh/openjiuwen--reasoning-loop-or-fixed-workflow
+cd openjiuwen--reasoning-loop-or-fixed-workflow
 python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
 
